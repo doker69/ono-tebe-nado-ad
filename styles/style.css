@@ -1,5 +1,5 @@
 
-/* Общие настройки */
+/* ОБЩИЕ НАСТРОЙКИ */
 html {
   scroll-behavior: smooth;
 }
@@ -33,7 +33,7 @@ a:hover {
   text-decoration: underline;
 }
 
-/* Шапка */
+/* ШАПКА */
 .header {
   display: grid;
   grid-template-columns: 1fr 148px 1fr;
@@ -80,7 +80,7 @@ a:hover {
   justify-self: end;
 }
 
-/* Главная обложка */
+/* ГЛАВНАЯ ОБЛОЖКА */
 .cover {
   position: relative;
   min-height: 757px;
@@ -151,14 +151,14 @@ a:hover {
   text-transform: uppercase;
 }
 
-/* Лоты */
+/* ЛОТЫ */
 .lots {
-  padding: 180px 50px 0;
+  padding: 180px 25px 0;
 }
 
 .lots__heading {
   margin-bottom: 27px;
-  padding-left: 28px;
+  padding-left: 0;
   font-size: 40px;
   font-weight: 700;
   text-transform: uppercase;
@@ -189,6 +189,7 @@ a:hover {
   color: #fff;
   background-position: center;
   background-size: cover;
+  background-repeat: no-repeat;
 }
 
 .card_type_film {
@@ -224,17 +225,17 @@ a:hover {
 
 .lots__look-more-link {
   display: inline-block;
-  margin: 30px 0 0 28px;
+  margin: 30px 0 0;
   text-decoration: underline;
 }
 
-/* Об аукционе */
+/* ОБ АУКЦИОНЕ */
 .about {
   display: grid;
   grid-template-columns: 1fr 2fr;
   gap: 25px;
   margin-top: 120px;
-  padding: 0 50px;
+  padding: 0 25px;
 }
 
 .about__column_logo {
@@ -276,13 +277,13 @@ a:hover {
   line-height: 1.2;
 }
 
-/* Подвал */
+/* ПОДВАЛ */
 .footer {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   align-items: start;
   margin-top: 180px;
-  padding: 0 50px 82px;
+  padding: 0 25px 82px;
 }
 
 .footer__address {
@@ -293,17 +294,11 @@ a:hover {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 20px;
+  gap: 0;
 }
 
 .footer__logo-link {
-  display: block;
-  width: 130px;
-}
-
-.footer__logo-link img {
-  display: block;
-  width: 100%;
+  display: none;
 }
 
 .footer__menu-list {
@@ -330,7 +325,7 @@ a:hover {
   height: 48px;
 }
 
-/* Адаптация */
+/* АДАПТАЦИЯ */
 @media (max-width: 768px) {
   .header {
     grid-template-columns: 1fr;
@@ -370,6 +365,11 @@ a:hover {
 
   .lots__card-list {
     flex-wrap: wrap;
+  }
+
+  .lots__card-list-item,
+  .card {
+    min-height: 450px;
   }
 
   .lots__card-list-item {
